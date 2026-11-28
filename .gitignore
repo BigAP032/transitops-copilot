@@ -1,0 +1,19 @@
+# Secrets
+.env
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Vector DB storage and cached embeddings
+chroma_db/
+.chroma/
+embeddings_cache/
+
+# IDE and local tool settings
+.vscode/
+.idea/
+.claude/settings.local.json
